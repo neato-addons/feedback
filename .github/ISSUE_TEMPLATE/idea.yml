@@ -1,0 +1,24 @@
+name: Idea
+description: Suggest a change or feature
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Addon
+      options:
+        - Neato Disenchant
+        - Neato MapHideUI
+        - Neato Enchant
+        - Neato CraftList
+        - Neato Chat
+        - Neato Stats
+        - New addon or whole suite
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like it to do?
+    validations:
+      required: true

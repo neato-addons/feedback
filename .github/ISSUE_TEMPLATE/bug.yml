@@ -1,0 +1,48 @@
+name: Bug report
+description: Something isn't working
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Addon
+      options:
+        - Neato Disenchant
+        - Neato MapHideUI
+        - Neato Enchant
+        - Neato CraftList
+        - Neato Chat
+        - Neato Stats
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Addon version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: other-addons
+    attributes:
+      label: Other interface addons you use
+    validations:
+      required: false
+  - type: textarea
+    id: error
+    attributes:
+      label: Error text
+      render: text
+    validations:
+      required: false
